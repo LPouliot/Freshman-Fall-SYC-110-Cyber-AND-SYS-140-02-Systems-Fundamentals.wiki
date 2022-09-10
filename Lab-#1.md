@@ -10,7 +10,6 @@ This lab was focused on understanding the conversion table of Hexadecimals, deci
 - Understanding the meaning of data conversion or its representation and how it applies to cyber security (which it does apply a lot)
 
 ***
-## Any problems you ran into during the lab, and what troubleshooting steps you took to fix 
-them.
+## Any problems you ran into during the lab, and what troubleshooting steps you took to fix them
 - One of the links was not working, so I had to find my own table to use which was by looking it up
-- Understanding the definitions were hard by memory so going back to what I have previously wrote in other papers were helpful
+- Understanding the definitions were hard by memory so going back to what I have previously written in other papers was helpful
