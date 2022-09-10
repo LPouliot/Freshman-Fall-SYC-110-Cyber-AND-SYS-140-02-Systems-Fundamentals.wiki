@@ -8,8 +8,11 @@ In this lab, I was able to virtually connect my physical computer to another com
 ***
 ### Any commands or instructions that you found useful and will need to use again in the future
 - using the @ symbol before entering the password to connect virtually to the computer, changes the network from Champlain to cyber.local.
-- VM Horrizon, a recently discovered VM in class that will help you access lab computers remotely
+- VM Horizon, a recently discovered VM in class that will help you access lab computers remotely
 -  SKIFF100-14.CYBER.LOCAL is an example of a computer that can be virtually connected, if being used, the person physically at that computer can deny your request. 
 
-
+***
+### Any problems you ran into during the lab, and what troubleshooting steps you took to fix them
+- It was a hassle to remember how to access the remote desktop, luckily nothing needed to be downloaded and I only needed to type it in the command bar (I must have skimmed through the instructions too fast at first)
+- In order to get the IP address of the computer you were accessing, Ipconfig needed to be used in the command prompt. Luckily the lab was able to show what command to use by the screenshot provided. 
 
