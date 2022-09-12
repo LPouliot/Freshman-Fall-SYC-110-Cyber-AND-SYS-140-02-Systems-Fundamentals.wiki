@@ -3,3 +3,4 @@
 
 ***
 # Lab #1
+[Lab 1](https://github.com/LPouliot/Knowledgebase-Site-Lab-Creation/wiki/Lab-%231)
