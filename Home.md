@@ -1,5 +1,6 @@
 #  Week 1: Course Introduction
 [Lab 0](https://github.com/LPouliot/Knowledgebase-Site-Lab-Creation/wiki/Lab-%230)
+
 [Week 01 Journal](https://github.com/LPouliot/Systems-help/wiki/Week-01-Journal)
 
 ***
