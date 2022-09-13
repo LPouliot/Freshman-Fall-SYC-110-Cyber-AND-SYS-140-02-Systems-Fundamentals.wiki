@@ -40,17 +40,17 @@ A cache is an incredibly fast type of memory. It’s designed for process operat
 All computer parts must work together for the performance to be efficient. The cache controller, system design, hard drive space, and processor speed all determine the performance. Operating systems’ memory and RAM as also important in improving the computer’s performance, especially with large games and depending on the user and what they want their computer to perform. Typically the main two caches, which the CPU will look first for data are found inside of the CPU. The third cache is found on the motherboard along with the Ram while the hard drive is in a different location in the computer.
 ***
 
-##Clocking (???)
+## Clocking (???)
 
 To control the transfer of 0 and 1, the motherboard creates a clocking system. This clocking system can be measured and displayed using a sine wave. A complete clock cycle is when the wavy line transverses above and below the middle-ground line. In more modern technology, data can be evenly set four times within a clock cycle, compared to the one set of data sent to the CPU in old computers. 
 ***
 
-##Graphics Processing Unit (GPU)
+## Graphics Processing Unit (GPU)
 
 Typically a computer that has better video quality and performance, mainly used for video games, contains a GPU(Graphing Processing Unit). Intel and AMD both include a GPU (otherwise known as an iGPU or an integrated graphics processor) within the CPU as they work parallel to each other. A computer system can have multiple GPUs as they mainly increase the graphics and systems performances. AMD has several “computer cores” or the number of CPUs or/and GPUs. They perform together to split the workload and keep the CPU from becoming overworked. 
 ***
 
-##Processor Cooling
+## Processor Cooling
 
 Overheating the CPU is extremely important to avoid and there are multiple ways to keep the CPU cool. Intel and AMD have methods to reduce energy consumption, (which creates heat,) by turning off parts of the processor that are not being used. Other methods are used or are optional to include to keep the CPU cool. 
 Typically, a heat sink, fan, thermal paste, and passive cooling are found in laptops are they can become compact and fit inside a small space. 
@@ -59,14 +59,14 @@ A heat pipe, liquid cooling, heat sink, fan, and vapor cooling can be found in a
 It is easy to locate the processor in the motherboard as it is attached to the fan or a heat sink. The chipset and I/O input and output can also be next to or attached to a heat sink as those are prone to overheating more quicker. Thermal paste can also turn or act like glue over time and can cause issues, especially when trying to remove the processor from the heat sink. Prying is not the best option and using a cleaner or alcohol wipe is recommended. 
 ***
 
-##Chipsets
+## Chipsets
 
 Chipsets are found on the motherboard and they work collaboratively with the processor. They review and decide what will be allowed on the computer. They act like a control center and can decide multiple factors like memory usage, RAM configurations, and what the motherboard can support. An example could be a plane, where the chip is found in the pilot room where the rest of the motherboard is the staff or sitting down in the seats. Intel, VIA tech, ATI tech or AMD, SiS, and NIVIDIA cooperation all are common chip manufacturers.
 
 The MCH (Memory Controller hub), otherwise known as the north bridge, is the memory controller hub. Meanwhile, the ICH (I/O controller hub), or south bridge, controls the motherboard and its features, ports, and interfaces. 
 ***
 
-##Questions
+## Questions
 
 The chapter portrays pipelines as an unquestioned benefit, but can you think of any downsides to pipelining, or any scenarios where pipelining may not be effective?
 
