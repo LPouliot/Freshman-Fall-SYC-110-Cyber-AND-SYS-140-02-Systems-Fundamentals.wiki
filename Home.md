@@ -7,5 +7,7 @@
 # Week 2: Data Types
 [Lab 1](https://github.com/LPouliot/Knowledgebase-Site-Lab-Creation/wiki/Lab-%231)
 
+[Homework 01 ](https://github.com/LPouliot/Systems-help/wiki/Homework-01)
+
 ***
 # Week 3: Processors & Computer Architecture
