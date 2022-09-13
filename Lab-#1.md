@@ -1,5 +1,5 @@
 # Data Types & Conversions
-## Link to Lab
+## Link to lab work
 [Pouliot_Lab1.dox.docx](https://github.com/LPouliot/Systems-help/files/9557809/Pouliot_Lab1.dox.docx)
 
 ***
