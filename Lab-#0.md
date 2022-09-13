@@ -1,4 +1,6 @@
 # Connecting to Cyber.Local Remotely
+## Link to work
+[Lab #0 Connecting to Cyber.Local Remotely .docx](https://github.com/LPouliot/Systems-help/files/9557796/Lab.0.Connecting.to.Cyber.Local.Remotely.docx)
 
 ***
 ### Summary
