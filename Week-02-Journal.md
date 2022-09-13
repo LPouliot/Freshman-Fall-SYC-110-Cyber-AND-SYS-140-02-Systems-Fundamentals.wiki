@@ -11,11 +11,11 @@ Savannah Ciak and I collaborated to understand the links listed for this reading
 
 
 
-##Processor Overview
+## Processor Overview
 
 A CPU (or microprocessor), is a central processing unit that is located in the motherboard of a computer. These coordinate input and output operations, execute instructions and perform calculations. The primary processor manufacturers today are AMD ( Advanced Micro Devices, Inc) Qualcomm, Apple Inc, NVIDIA, Samsung, VIA, Motorola, and Intel. The major manufacturers of desktops and laptop processors are Intel and AMD.
 ***
-##Processor Basics
+## Processor Basics
 
 Herz = cycle 
 One Herz = one cycle 
