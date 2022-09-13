@@ -1,4 +1,6 @@
 # Data Types & Conversions
+## Link to Lab
+[Pouliot_Lab1.dox.docx](https://github.com/LPouliot/Systems-help/files/9557809/Pouliot_Lab1.dox.docx)
 
 ***
 This lab was focused on understanding the conversion table of Hexadecimals, decimals, binary, and now the new inclusion of ASCII and EBCIDEC. EBCIDEC and ASCII were learned and showed how they interact with the other conversions, along with understanding how they can be found directly on the computer.
