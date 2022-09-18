@@ -11,10 +11,10 @@ What is the difference between the L1, L2, and L3 caches?
 How many times can a modern computer send data in a single clock cycle?
 
 Consider the following items:
-CPU fan
-Case fan
-Heat sink
-Thermal tank
+* CPU fan
+* Case fan
+* Heat sink
+* Thermal tank
 
 Which of these items is not used to cool a processor?
 
