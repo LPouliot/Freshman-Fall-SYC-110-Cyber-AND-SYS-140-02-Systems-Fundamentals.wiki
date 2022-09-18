@@ -11,3 +11,4 @@
 
 ***
 # Week 3: Processors & Computer Architecture
+[Week 03 Journal ](https://github.com/LPouliot/Systems-help/wiki/Week-03-Journal)
