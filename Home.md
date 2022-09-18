@@ -12,4 +12,7 @@
 [Week 02 Journal](https://github.com/LPouliot/Systems-help/wiki/Week-02-Journal)
 ***
 # Week 3: Processors & Computer Architecture
+
+[Homework 02](https://github.com/LPouliot/Systems-help/wiki/Homework-02)
+
 [Week 03 Journal ](https://github.com/LPouliot/Systems-help/wiki/Week-03-Journal)
