@@ -21,5 +21,6 @@
 
 #  Week 4: Memory and Processes
 
+[Lab 4](https://github.com/LPouliot/Systems-help/wiki/Lab-%234)
 
 [Week 04 Journal](https://github.com/LPouliot/Systems-help/wiki/Week-04-Journal)
