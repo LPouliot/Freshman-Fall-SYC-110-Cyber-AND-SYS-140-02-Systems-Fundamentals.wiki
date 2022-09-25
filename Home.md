@@ -20,3 +20,6 @@
 ***
 
 #  Week 4: Memory and Processes
+
+
+[Week 04 Journal](https://github.com/LPouliot/Systems-help/wiki/Week-04-Journal)
