@@ -17,3 +17,6 @@
 [Homework 02](https://github.com/LPouliot/Systems-help/wiki/Homework-02)
 
 [Week 03 Journal ](https://github.com/LPouliot/Systems-help/wiki/Week-03-Journal)
+***
+
+#  Week 4: Memory and Processes
