@@ -6,8 +6,8 @@
 This Journal mainly talked about Memory and processes included. Such as the storage methods, secondary storage management, the multiple different ways data can be stored, and how storage works. 
 ***
 ## Questions 
-## Have you used cloud storage in the past? Do you prefer local or cloud storage of your data? Explain your answer.
+### Have you used cloud storage in the past? Do you prefer local or cloud storage of your data? Explain your answer.
 I have used cloud storage a lot and I currently still use it for my mobile device. My family and I all share cloud storage, so all of our devices send photos, apps, and other data into one cloud. So far I have only used cloud storage and it has worked until you run out of space and then it gets a bit annoying to pay for more storage (since everyone shares the same cloud it is more prone to storage issues). Other than that, it is easy to link new devices, transfer data, and there is a low threat of losing it since if one device breaks there are other devices that are holding all the data. 
 ***
-## Based on the storage management handout, do you think contiguous, chained, or indexed allocation is the best method for allocating hard drive space?
+### Based on the storage management handout, do you think contiguous, chained, or indexed allocation is the best method for allocating hard drive space?
 
