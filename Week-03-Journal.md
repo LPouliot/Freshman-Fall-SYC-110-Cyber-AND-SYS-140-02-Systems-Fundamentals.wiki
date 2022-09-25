@@ -1,6 +1,6 @@
 # Week 03 Journal 
 ***
-[Week Two Journal Link](https://docs.google.com/document/d/1Tn44GEr9USqMeTtfKHHkS-5Gm5YsBSj212kCHq3qz7Y/edit)
+[Week Three Journal Link](https://docs.google.com/document/d/1Tn44GEr9USqMeTtfKHHkS-5Gm5YsBSj212kCHq3qz7Y/edit)
 ***
 ## Summary 
 This Journal mainly talked about Memory and the management that is placed behind it in order for it to work. It also talks about Process management, the memory overview, and a bit about flash memories. 
