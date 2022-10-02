@@ -32,20 +32,29 @@ In this lab, you will obtain some additional knowledge on storage technology, an
 ### What is the capacity?  
 ### What is the speed?  
 ### How much cache does the drive have? 
-
+- 
 What type of drive is it?  HP S650 1.92TB 2.5 Inch SSD SATA III 3D NAND PC Internal Solid State Drive. 
+
 What is the capacity? 1920 GB / 1.92 TB
+
 What is the speed? 560 MB/s
+
 How much cache does the drive have? SLC Cache (for SSD) 
-
+- 
 What type of drive is it?  Neo Forza NFS01 2.5" 480GB 3D TLC SATA III High Read, 510MB/s Write Internal Solid State Drive(SSD)
-What is the capacity? 480GB 
-What is the speed?  Up to 560 MB/s
-How much cache does the drive have?  SLC Cache (for SSD)
 
+What is the capacity? 480GB 
+
+What is the speed?  Up to 560 MB/s
+
+How much cache does the drive have?  SLC Cache (for SSD)
+- 
 What type of drive is it? WD Blue 2TB Desktop Hard Disk Drive - 7200 RPM SATA 6Gb/s 256MB Cache 3.5 Inch
+
 What is the capacity? 2TB
+
 What is the speed? 7200 RPM (revolutions per minute) 
+
 How much cache does the drive have? 256MB
 ***
 ### What is an SSD Drive?  What are the advantages of using an SSD Disk Drive? Compare and contrast 2 models from separate manufacturers (one from each of similar size).  Make sure you do a feature-to-feature comparison using drives of the same size. (4 points)
@@ -54,13 +63,19 @@ Some examples of features are speed, storage capacity (aka size of the drive), e
 - SSD uses flash memory for low heat producing, reliable, quiet, secure, long-lasting, and fast. They are installed as internal or external units. They are also used when there are extreme temperatures or when the drive might be jolted and in conjunction with mechanical hard drive storage. 
 
 What type of drive is it? SAMSUNG 980 PRO M.2 2280 1TB PCI-Express Gen 4.0 x4, NVMe 1.3c Samsung V-NAND 3-bit MLC Internal Solid State Drive (SSD)
-What is the capacity? 1TB
-What is the speed?  Up to 7000 MB/s 
-How much cache does the drive have? 1GB LPDDR4
 
-What type of drive is it? SAMSUNG 980 PRO M.2 2280 1TB PCI-Express Gen 4.0 x4, NVMe 1.3c Samsung V-NAND 3-bit MLC Internal Solid State Drive (SSD)
 What is the capacity? 1TB
+
+What is the speed?  Up to 7000 MB/s 
+
+How much cache does the drive have? 1GB LPDDR4
+-
+What type of drive is it? SAMSUNG 980 PRO M.2 2280 1TB PCI-Express Gen 4.0 x4, NVMe 1.3c Samsung V-NAND 3-bit MLC Internal Solid State Drive (SSD)
+
+What is the capacity? 1TB
+
 What is the speed? Up to 7000 MB/s
+
 How much cache does the drive have? Samsung 1GB Low Power DDR4 SDRAM
 ***
 ### There are numerous Personal Cloud Solutions (Dropbox, Google Drive, available to provide various amounts of disk storage to the “world”.  Briefly explain the advantages/disadvantages of using cloud storage.  Describe two personal cloud solutions after a brief investigation. (4 points)
