@@ -26,3 +26,5 @@
 [Week 04 Journal](https://github.com/LPouliot/Systems-help/wiki/Week-04-Journal)
 ***
 # Week 5: Data Storage
+
+[Lab 05](https://github.com/LPouliot/Systems-help/wiki/Lab-%235)
