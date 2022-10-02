@@ -33,44 +33,46 @@ In this lab, you will obtain some additional knowledge on storage technology, an
 ### What is the speed?  
 ### How much cache does the drive have? 
 
-_What type of drive is it?  HP S650 1.92TB 2.5 Inch SSD SATA III 3D NAND PC Internal Solid State Drive. _
+> _What type of drive is it?  HP S650 1.92TB 2.5 Inch SSD SATA III 3D NAND PC Internal Solid State Drive._
 
-_What is the capacity? 1920 GB / 1.92 TB_
+> _What is the capacity? 1920 GB / 1.92 TB_
 
-_What is the speed? 560 MB/s_
+> _What is the speed? 560 MB/s_
 
-_How much cache does the drive have? SLC Cache (for SSD) _
+> _How much cache does the drive have? SLC Cache (for SSD) _
 
 
 _What type of drive is it?  Neo Forza NFS01 2.5" 480GB 3D TLC SATA III High Read, 510MB/s Write Internal Solid State Drive(SSD)_
 
-_What is the capacity? 480GB _
+_What is the capacity? 480GB_
 
 _What is the speed?  Up to 560 MB/s_
 
 _How much cache does the drive have?  SLC Cache (for SSD)_
 
 
-_What type of drive is it? WD Blue 2TB Desktop Hard Disk Drive - 7200 RPM SATA 6Gb/s 256MB Cache 3.5 Inch_
+> _What type of drive is it? WD Blue 2TB Desktop Hard Disk Drive - 7200 RPM SATA 6Gb/s 256MB Cache 3.5 Inch_
 
-_What is the capacity? 2TB_
+> _What is the capacity? 2TB_
 
-_What is the speed? 7200 RPM (revolutions per minute) _
+> _What is the speed? 7200 RPM (revolutions per minute) _
 
-_How much cache does the drive have? 256MB_
+> _How much cache does the drive have? 256MB_
+***
+
 ***
 ### What is an SSD Drive?  What are the advantages of using an SSD Disk Drive? Compare and contrast 2 models from separate manufacturers (one from each of similar size).  Make sure you do a feature-to-feature comparison using drives of the same size. (4 points)
 Some examples of features are speed, storage capacity (aka size of the drive), etc.  Refer to your Notes from the SSD drive video to refresh on features of an SSD drive.
 
 - SSD uses flash memory for low heat producing, reliable, quiet, secure, long-lasting, and fast. They are installed as internal or external units. They are also used when there are extreme temperatures or when the drive might be jolted and in conjunction with mechanical hard drive storage. 
 
-_What type of drive is it? SAMSUNG 980 PRO M.2 2280 1TB PCI-Express Gen 4.0 x4, NVMe 1.3c Samsung V-NAND 3-bit MLC Internal Solid State Drive (SSD)_
+> _What type of drive is it? SAMSUNG 980 PRO M.2 2280 1TB PCI-Express Gen 4.0 x4, NVMe 1.3c Samsung V-NAND 3-bit MLC Internal Solid State Drive (SSD)_
 
-_What is the capacity? 1TB_
+> _What is the capacity? 1TB_
 
-_What is the speed?  Up to 7000 MB/s _
+> _What is the speed?  Up to 7000 MB/s _
 
-_How much cache does the drive have? 1GB LPDDR4_
+> _How much cache does the drive have? 1GB LPDDR4_
 
 
 _What type of drive is it? SAMSUNG 980 PRO M.2 2280 1TB PCI-Express Gen 4.0 x4, NVMe 1.3c Samsung V-NAND 3-bit MLC Internal Solid State Drive (SSD)_
