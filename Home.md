@@ -30,3 +30,5 @@
 [Lab 05](https://github.com/LPouliot/Systems-help/wiki/Lab-%235)
 
 [Week 05 Journal ](https://github.com/LPouliot/Systems-help/wiki/Week-05-Journal)
+***
+# Week 6: System Integration
