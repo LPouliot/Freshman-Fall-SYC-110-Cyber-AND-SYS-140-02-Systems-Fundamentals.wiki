@@ -20,7 +20,8 @@ I read chapter 12 in the tech book and answered a few questions related to the t
 - **additional system cooling**
 
 **3. Which three design environments would have the largest display needs? Justify your answers. (Choose three.) (3 points)**
-**CAD: Computer-aided design (CAD) and computer-aided manufacturing (CAM) in manufacturing plants by engineers or design engineers, along with graphic designers. They need very high-end processors, RAM, GPU, and other major components that are very efficient and incredibly expensive.**
+
+**- CAD: Computer-aided design (CAD) and computer-aided manufacturing (CAM) in manufacturing plants by engineers or design engineers, along with graphic designers. They need very high-end processors, RAM, GPU, and other major components that are very efficient and incredibly expensive.**
 **industrial**
 **- Gaming: They are usually built by the user so they have the components the user wants to have. Depending on the price range and how much the user wants, they can get very expensive with high-end RAM, dual displays, cooling, expensive mouses, and much more. **
 **- audio/video editing: This is used to manipulate sounds or video and requires a lot of hard drive space and RAM, along with special speakers and a personal digital tablet or scanner.** 
