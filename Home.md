@@ -35,5 +35,7 @@
 
 [Lab 6](https://github.com/LPouliot/SYS-140-02-Systems-Fundamentals/wiki/Lab-%236)
 
+[Homework 03](https://github.com/LPouliot/SYS-140-02-Systems-Fundamentals/wiki/Homework-03)
+
 ***
 # Week 7: System Administration
