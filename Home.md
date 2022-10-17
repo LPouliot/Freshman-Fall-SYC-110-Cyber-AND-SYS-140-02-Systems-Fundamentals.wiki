@@ -37,5 +37,7 @@
 
 [Homework 03](https://github.com/LPouliot/SYS-140-02-Systems-Fundamentals/wiki/Homework-03)
 
+[Week 06 Journal ](https://github.com/LPouliot/SYS-140-02-Systems-Fundamentals/wiki/Week-06-Journal)
+
 ***
 # Week 7: System Administration
