@@ -32,5 +32,8 @@
 [Week 05 Journal ](https://github.com/LPouliot/Systems-help/wiki/Week-05-Journal)
 ***
 # Week 6: System Integration
+
+[Lab 6](https://github.com/LPouliot/SYS-140-02-Systems-Fundamentals/wiki/Lab-%236)
+
 ***
 # Week 7: System Administration
