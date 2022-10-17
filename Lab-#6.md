@@ -9,5 +9,3 @@ I focused on creating a laptop for my mother, who works as an accountant and nee
 ## Assignment Purpose:
 You have a budget of $1000 to purchase workstation hardware (without peripheral devices, such as a scanner or printer). If you go over the budget, please provide a justification and explain those components and why it is needed. Select or configure a system that provides optimal performance for your day-to-day and academic use.
 ***
-## Questions:
-***
