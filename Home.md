@@ -41,3 +41,5 @@
 
 ***
 # Week 7: System Administration
+
+[Lab 07](https://github.com/LPouliot/SYS-140-02-Systems-Fundamentals/wiki/Lab-%237)
