@@ -27,7 +27,7 @@
 ***
 # Week 5: Data Storage
 
-[Lab 05](https://github.com/LPouliot/Systems-help/wiki/Lab-%235)
+[Lab 5](https://github.com/LPouliot/Systems-help/wiki/Lab-%235)
 
 [Week 05 Journal ](https://github.com/LPouliot/Systems-help/wiki/Week-05-Journal)
 ***
