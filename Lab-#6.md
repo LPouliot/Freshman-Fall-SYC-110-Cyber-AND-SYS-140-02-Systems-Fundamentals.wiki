@@ -3,7 +3,7 @@
 [Lab 06](https://docs.google.com/document/d/17T7_5j-GXrmt_Wer6NfR9BhAMhNz5jhS8mnmTk2cxOM/edit)
 ***
 ## Summary 
-I focused on creating a laptop for my mother, who works as an accountant and needs a new setup. I focused on any aspects that would help include more storage and holding plenty of programs that an accountant would need to complete work. 
+I focused on creating a laptop for my mother, who works as an accountant and needs a new setup. I focused on any aspects that would help including more storage and holding plenty of programs that an accountant would need to complete work. 
 *** 
 
 ## Assignment Purpose:
