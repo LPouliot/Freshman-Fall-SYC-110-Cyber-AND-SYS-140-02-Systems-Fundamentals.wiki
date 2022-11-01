@@ -3,7 +3,7 @@
 [Week 09 Journal ](https://docs.google.com/document/d/1dO4vBYk7lT4MM8T4pfKqSuggt6JCtTLKgHVAF7lWb94/edit)
 ***
 ## Summary 
-
+This journal focused on the importance of networks, and what types there are (we mainly look at the star network). The journal also goes over the TCP/IP and the multiple layers, along with finding out which layer could be causing an issue and how to find it. Some network addressing is also included with some cmd codes and what they do. 
 ***
 ## Questions
 ### **How would you classify Champlain's network (for example, is it a PAN, LAN, or WAN)? Justify your answer.**
