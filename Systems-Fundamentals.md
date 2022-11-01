@@ -55,6 +55,11 @@
 ***
 
 # Week 9: I/O
+[Lab 8](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Lab-%238)
+
+[Homework 05](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Homework-05)
+
+[Week 09 Journal ](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Week-09-Journal)
 ***
 
 # Week 10: Networking
