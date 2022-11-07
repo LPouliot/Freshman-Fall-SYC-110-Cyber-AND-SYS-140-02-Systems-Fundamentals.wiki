@@ -69,3 +69,5 @@
 
 [Homework 06](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Homework-06)
 ***
+
+# Week 11: Scripting
