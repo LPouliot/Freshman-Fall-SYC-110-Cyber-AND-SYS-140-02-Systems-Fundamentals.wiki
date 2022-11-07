@@ -7,7 +7,7 @@
 - References from canvas + links of helpful things
 - Class notes
 - Special notes from the book 
-- [find a place for this link](file:///C:/Users/lily.pouliot/Downloads/SYS140_Command_Prompt_Notes%20(1).pdf)
+- find a place for this link = file:///C:/Users/lily.pouliot/Downloads/SYS140_Command_Prompt_Notes%20(1).pdf
 
 
 
