@@ -1,9 +1,9 @@
-# Exploring Network Tools
+# Networking 
 ## Link to lab work
 [Lab 09.b](https://docs.google.com/document/d/1OtrwIkgzzpZSY5F2kjfDOgw6PXTY62RG/editt)
 ***
 ## Summary 
-
+This lab focused on networking using the Virtual Machine. TCP view and Whois is used in the lab. TCP view is downloaded from the SysInternals link from Windows while the Whois command us used un the cmd strip in the VM. 
 *** 
 
 ## Assignment Purpose:
