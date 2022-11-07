@@ -8,6 +8,7 @@ This assignment will give you some practice with some simple Windows command-lin
 ### Work (without the photos)
 
 **Part 2: The Commands**
+
 For this section, you will be entering a series of commands and seeing how they impact your machine. Items to submit for your homework are bolded below.
 This assignment can be done either on your Skiff workstation, your virtual machine, or your Windows home computer.
 Open a command prompt on your computer.
@@ -29,6 +30,7 @@ Take a screenshot of your command window showing the del, cd, and rd commands an
 ***
 
 **Part 3: Other Commands**
+
 Take a look at the "Other Commands You Should Look Over" and "Commands Format" sections in Chap. 15 of the book. Pick two of them that we haven't covered previously in this assignment. Include the following in your homework submission:
 A short description of what the command does.
 A sentence explaining why the command is useful.
