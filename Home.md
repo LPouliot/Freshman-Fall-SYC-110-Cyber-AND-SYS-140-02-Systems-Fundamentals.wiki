@@ -7,6 +7,7 @@
 - References from canvas + links of helpful things
 - Class notes
 - Special notes from the book 
+- Cyber Notes
 - [find a place for this file ](https://docs.google.com/document/d/1CjnpaLuK5U_IpDuIknm_Eg3vecuVMrWiyEEiLUIO_Nc/edit)
 
 
