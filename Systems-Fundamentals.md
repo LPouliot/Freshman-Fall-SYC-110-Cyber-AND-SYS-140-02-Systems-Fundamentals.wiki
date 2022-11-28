@@ -77,6 +77,7 @@
 
 [Week 10 Journal ](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Week-10-Journal)
 ***
+
 # Week 12: Computer Security
 [Lab 12.a](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Lab-%2312.a)
 
@@ -84,10 +85,13 @@
 
 [Homework 07](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Homework-07)
 ***
-# Week 13: More Security 
 
+# Week 13: More Security 
+[Lab 13](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Lab-%2313)
 ***
+
 # Week 14: Securing Systems 
 
 ***
+
 # Week 15: Network Digital Forensics 
