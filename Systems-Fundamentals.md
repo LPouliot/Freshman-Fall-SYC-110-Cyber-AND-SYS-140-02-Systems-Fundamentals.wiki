@@ -72,6 +72,7 @@
 
 # Week 11: Scripting
 
+[Week 10 Journal ](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Week-10-Journal)
 ***
 # Week 12: Computer Security
 
