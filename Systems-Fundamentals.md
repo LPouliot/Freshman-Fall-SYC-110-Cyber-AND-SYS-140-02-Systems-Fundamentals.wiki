@@ -79,6 +79,8 @@
 ***
 # Week 12: Computer Security
 
+
+[Homework 07](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Homework-07)
 ***
 # Week 13: More Security 
 
