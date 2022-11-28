@@ -1,6 +1,6 @@
 # Processes
-## Linux Commands
-[Lab 11.b](https://docs.google.com/document/d/1PXaHmUfkSJF41pi95kxvOaiSJ6c6Vt41ruNAZp20fm8/edit#heading=h.pngmysfqqwtv)
+## Scripting part 2
+[Lab 11.b](https://docs.google.com/document/d/1zCw7tkMFMIPWLGCOUAwVXBcwo3KbE3L9WWUUoawQiZY/edit)
 ***
 ## Summary 
  
