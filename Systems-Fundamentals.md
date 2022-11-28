@@ -78,7 +78,9 @@
 [Week 10 Journal ](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Week-10-Journal)
 ***
 # Week 12: Computer Security
+[Lab 12.a](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Lab-%2312.a)
 
+[Lab 12.b](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Lab-%2312.b)
 
 [Homework 07](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Homework-07)
 ***
