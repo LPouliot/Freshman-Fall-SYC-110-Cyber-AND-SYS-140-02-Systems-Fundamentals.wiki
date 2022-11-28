@@ -71,6 +71,9 @@
 ***
 
 # Week 11: Scripting
+[Lab 11.a](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Lab-%2311.a)
+
+[Lab 11.b](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Lab-%2311.b)
 
 [Week 10 Journal ](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Week-10-Journal)
 ***
