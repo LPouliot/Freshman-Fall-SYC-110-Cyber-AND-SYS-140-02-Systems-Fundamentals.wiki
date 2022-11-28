@@ -91,7 +91,9 @@
 ***
 
 # Week 14: Securing Systems 
+[Lab 14.a](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Lab-%2314.a)
 
+[Lab 14.b](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Lab-%2314.b)
 ***
 
 # Week 15: Network Digital Forensics 
