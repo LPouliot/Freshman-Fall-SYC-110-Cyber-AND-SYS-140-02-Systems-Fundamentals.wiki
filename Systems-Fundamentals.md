@@ -71,3 +71,15 @@
 ***
 
 # Week 11: Scripting
+
+***
+# Week 12: Computer Security
+
+***
+# Week 13: More Security 
+
+***
+# Week 14: Securing Systems 
+
+***
+# Week 15: Network Digital Forensics 
