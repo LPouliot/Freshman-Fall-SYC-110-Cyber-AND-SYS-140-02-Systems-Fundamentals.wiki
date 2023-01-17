@@ -5,6 +5,8 @@
 
 [Useful Links](https://github.com/LPouliot/Freshman-Fall-SYS-140-02-Systems-Fundamentals/wiki/Useful-Links)
 
+[Notes from Fall Cyber Security](https://github.com/LPouliot/Freshman-Fall-SYS-140-02-Systems-Fundamentals/wiki/Notes-from-Cyber)
+
 ***
 # **List of Things to Complete**
 - References from canvas + links of helpful things
