@@ -1,4 +1,4 @@
-# Welcome to the Freshman- SYS-140-02: Systems Fundamentals wiki!
+# Welcome to the Freshman Fall- SYS-140-02: Systems Fundamentals wiki!
 ## And more from Fall Semester 
 
 [SYS-140-02: Systems Fundamentals - Fall 2022](https://github.com/LPouliot/Freshman-Year-Tech-Classes/wiki/Systems-Fundamentals)
